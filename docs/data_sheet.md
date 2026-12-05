@@ -2,9 +2,10 @@ Data set name: PMST Thayong Kom
 
 Data set developer(s): Susie Kanshouwa, Sandra Auderset, Antonia Pauly
 
-Data sheet author(s):Susie Kanshouwa, Sandra Auderset
+Data sheet author(s): Susie Kanshouwa, Sandra Auderset
 
 Others who contributed to this document: Graceson Hmangte, Nimsonei Hmangte, Hringshon Karong
+
 
 
 # Motivation
@@ -23,6 +24,7 @@ The data set was created by a team of researchers at the Department of Linguisti
 This work is funded by SNSF (Swiss National Science Foundation) Grant 10000946 to Linda Konnerth at the University of Bern.
 
 
+
 # Composition
 
 This Paralex data set documents paradigms of inflected verb forms as well as pronouns.
@@ -35,28 +37,25 @@ For Thayong, it is a version of the community orthography used by speakers.
 
 **How many instances are there in total?**
 
-* Number of inflected forms: 178
-* Number of unique inflected forms: 128
+* Number of inflected forms: 214
+* Number of unique inflected forms: 141
 * Number of unique scenarios (person, number, TAM, polarity combinations): 163
 * Number of inflected forms per paradigm and subparadigm:
 
-|paradigm |variants_tag  |analysis_tag   |  n|
-|:--------|:-------------|:--------------|--:|
-|pron     |unspecified   |               |  7|
-|fut.aff  |dialect_var   |fusion         |  1|
-|fut.aff  |dialect_var   |               |  1|
-|fut.aff  |sociolect_var |               |  1|
-|fut.aff  |unspecified   |               | 39|
-|fut.neg  |formal        |               |  2|
-|fut.neg  |informal      |               |  2|
-|fut.neg  |sociolect_var |               |  4|
-|fut.neg  |unspecified   |               | 37|
-|nfut.aff |dialect_var   |               |  2|
-|nfut.aff |sociolect_var |               |  1|
-|nfut.aff |unspecified   |               | 39|
-|nfut.neg |sociolect_var |               |  2|
-|nfut.neg |unspecified   |variable_order |  1|
-|nfut.neg |unspecified   |               | 39|
+|paradigm |variants_tag  |analysis_tag |  n|
+|:--------|:-------------|:------------|--:|
+|pron     |unspecified   |             |  7|
+|fut.aff  |dialect_var   |fusion       |  1|
+|fut.aff  |dialect_var   |             |  1|
+|fut.aff  |unspecified   |             | 43|
+|fut.neg  |formal        |             | 18|
+|fut.neg  |informal      |             | 18|
+|fut.neg  |sociolect_var |             |  1|
+|fut.neg  |unspecified   |             | 31|
+|nfut.aff |dialect_var   |             |  2|
+|nfut.aff |unspecified   |             | 43|
+|nfut.neg |unspecified   |             | 49|
+
 
 
 **Language varieties**
@@ -68,7 +67,7 @@ Language variety description: This variety is spoken in Thayong village, located
 
 **Does the data pertain to specific dialects, geographical locations, genre, etc?**
 
-The data was collected from Thayong village. There are six regional varieties in Kom: Mongtung variety, Sinamkom variety, Moirang variety, Mantak variety, Sagang variety, and Tonsen variety. Thayong belongs to the Mongtung variety, which is considered to be the standard variety of Kom.
+The data was collected from Thayong village. According to Kom 2009, there are six regional varieties in Kom: Mongtung variety, Sinamkom variety, Moirang variety, Mantak variety, Sagang variety, and Tonsen variety. Thayong belongs to the Mongtung variety, which is considered to be the standard variety of Kom.
 
 **Does the data set contain all possible instances or is it a sample (not necessarily random) of instances from a larger set?**
 
@@ -94,6 +93,7 @@ NA
 
 The data set pertains to small or indigenous language communities, namely those of the Kom people in Manipur.
 The data are published here with the consent of the community.
+
 
 
 # Collection process
@@ -125,6 +125,7 @@ Only the contributors listed at the beginning of this file.
 The data was collected predominantly between November and February 2025.
 
 
+
 # Preprocessing/cleaning/labeling
 
 **How were the inflected forms obtained?**
@@ -153,6 +154,7 @@ Yes (not publicly available yet).
 The data was prepared for Paralex with the open source software R using RStudio.
 
 
+
 # Uses
 
 **Has the data set been used for any published work already?**
@@ -166,6 +168,7 @@ It can be used for descriptive and comparative analyses.
 **Are there tasks for which the data set should not be used?**
 
 No.
+
 
 
 # Distribution
@@ -183,8 +186,10 @@ The data set is available on GitHub at https://github.com/isw-unibe-ch.
 The data set is distributed under a CC-BY-SA 4.0 license.
 
 
+
 # Maintenance
 
 **If others want to extend/augment/build on/contribute to the data set, is there a mechanism for them to do so?**
 
 For suggestions or error reports please open an issue on GitHub.
+

@@ -98,6 +98,7 @@ cell_id,POS,label,language_id
 2.sg.fut.neg,verb,2SG.FUT.NEG,komthayong
 2.sg.nfut.aff,verb,2SG.NFUT.AFF,komthayong
 2.sg.nfut.neg,verb,2SG.NFUT.NEG,komthayong
+3.pl.1.pl.excl.fut.aff,verb,3PL>1PL.EXCL.FUT.AFF,komthayong
 3.pl.1.pl.excl.fut.neg,verb,3PL>1PL.EXCL.FUT.NEG,komthayong
 3.pl.1.pl.excl.nfut.aff,verb,3PL>1PL.EXCL.NFUT.AFF,komthayong
 3.pl.1.pl.excl.nfut.neg,verb,3PL>1PL.EXCL.NFUT.NEG,komthayong
